@@ -1,0 +1,233 @@
+.hd-page {
+    background: #f5f8fc;
+    color: #172033;
+}
+
+.hd-topbar {
+    background: #ffffff;
+    padding: 18px 7%;
+    border-bottom: 1px solid #e5eaf1;
+}
+
+.hd-back {
+    color: #173b6c;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.hd-back:hover {
+    text-decoration: underline;
+}
+
+.hd-content {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 30px 5% 60px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.hd-card {
+    background: #ffffff;
+    border: 1px solid #e1e8f0;
+    border-radius: 12px;
+    padding: 23px;
+    box-shadow: 0 3px 12px rgba(20, 50, 90, 0.05);
+}
+
+.hd-card h2 {
+    margin: 0 0 14px;
+    font-size: 19px;
+    color: #173c63;
+}
+
+.hd-card p {
+    margin: 0 0 8px;
+    line-height: 1.6;
+}
+
+.hd-muted {
+    color: #64748b;
+    font-size: 14px;
+}
+
+/* Hero */
+
+.hd-hero {
+    display: flex;
+    justify-content: space-between;
+    gap: 24px;
+    flex-wrap: wrap;
+}
+
+.hd-hero-main {
+    flex: 1 1 340px;
+}
+
+.hd-hero-main h1 {
+    margin: 0 0 8px;
+    font-size: 28px;
+    color: #173c63;
+}
+
+.hd-address {
+    color: #64748b;
+}
+
+.hd-hero-side {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 10px;
+    min-width: 210px;
+}
+
+.hd-rating {
+    align-self: flex-end;
+    background: #fff6e0;
+    color: #8a5a00;
+    padding: 6px 12px;
+    border-radius: 6px;
+    font-weight: 600;
+}
+
+/* Buttons */
+
+.hd-btn {
+    display: inline-block;
+    text-align: center;
+    padding: 11px 16px;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: 600;
+    text-decoration: none;
+    cursor: pointer;
+    border: 1px solid transparent;
+}
+
+.hd-btn-primary {
+    background: #173b6c;
+    color: #ffffff;
+}
+
+.hd-btn-primary:hover {
+    background: #0f2a4d;
+}
+
+.hd-btn-outline {
+    background: #ffffff;
+    color: #173b6c;
+    border-color: #173b6c;
+}
+
+.hd-btn:disabled {
+    opacity: 0.55;
+    cursor: not-allowed;
+}
+
+/* Tags */
+
+.hd-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 10px;
+}
+
+.hd-tags span {
+    background: #edf5ff;
+    color: #245b91;
+    padding: 7px 11px;
+    border-radius: 6px;
+    font-size: 13px;
+}
+
+/* Services */
+
+.hd-list {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.hd-list-item {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 11px 13px;
+    background: #f7fafd;
+    border: 1px solid #e5edf5;
+    border-radius: 8px;
+}
+
+/* Doctors */
+
+.hd-doctors {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+}
+
+.hd-doctor {
+    border: 1px solid #e1e8f0;
+    border-radius: 10px;
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.hd-doctor-head {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.hd-doctor h3 {
+    margin: 0 0 4px;
+    font-size: 17px;
+    color: #173c63;
+}
+
+.hd-slots {
+    margin: 4px 0 8px;
+}
+
+.hd-doctor .hd-btn {
+    margin-top: auto;
+}
+
+/* Status */
+
+.hd-status {
+    max-width: 560px;
+    margin: 80px auto;
+    padding: 0 5%;
+    text-align: center;
+    color: #64748b;
+}
+
+.hd-error h2 {
+    color: #b3261e;
+}
+
+/* Responsive */
+
+@media (max-width: 720px) {
+    .hd-doctors {
+        grid-template-columns: 1fr;
+    }
+
+    .hd-hero-side {
+        width: 100%;
+    }
+
+    .hd-rating {
+        align-self: flex-start;
+    }
+}
+
+.hd-content > .hd-back {
+    align-self: flex-start;
+}

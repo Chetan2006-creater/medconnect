@@ -1,0 +1,87 @@
+/* Patient records page (shared building blocks are in components/ui.css) */
+
+.rc-stack {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.rc-list {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.rc-item {
+    display: flex;
+    justify-content: space-between;
+    gap: 16px;
+    flex-wrap: wrap;
+    padding: 16px;
+    border: 1px solid #e1e8f0;
+    border-radius: 12px;
+}
+
+.rc-item-main {
+    flex: 1 1 280px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    align-items: flex-start;
+}
+
+.rc-item-main h3,
+.rc-note h3 {
+    font-size: 17px;
+    color: #173b6c;
+}
+
+.rc-description {
+    color: #475569;
+    font-size: 14.5px;
+}
+
+.rc-item-actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    gap: 8px;
+}
+
+.rc-note {
+    padding: 18px;
+    border: 1px solid #e1e8f0;
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.rc-note-block {
+    padding: 12px 14px;
+    background: #f7fafd;
+    border: 1px solid #e5edf5;
+    border-radius: 10px;
+}
+
+.rc-note-block strong {
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: #64748b;
+}
+
+.rc-note-block p {
+    margin-top: 4px;
+    white-space: pre-wrap;
+    line-height: 1.5;
+}
+
+.rc-followup {
+    font-weight: 600;
+    color: #0e6b58;
+}
+
+.rc-health-note {
+    margin-bottom: 16px;
+}

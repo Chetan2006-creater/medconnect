@@ -1,0 +1,402 @@
+/* Staff portal (shared building blocks are in components/ui.css) */
+
+/* ---------- frame ---------- */
+
+.pt-shell {
+    min-height: 100vh;
+    background: #f5f8fc;
+    display: flex;
+    flex-direction: column;
+}
+
+.pt-header {
+    background: #0f2a4d;
+    color: #ffffff;
+    position: sticky;
+    top: 0;
+    z-index: 50;
+}
+
+.pt-header-inner {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 12px 25px;
+    display: flex;
+    align-items: center;
+    gap: 28px;
+    flex-wrap: wrap;
+}
+
+.pt-brand {
+    color: #ffffff;
+    font-size: 22px;
+    font-weight: 800;
+    display: flex;
+    align-items: baseline;
+    gap: 10px;
+}
+
+.pt-brand span,
+.pt-auth-brand span {
+    color: #2fd0b0;
+}
+
+.pt-brand small,
+.pt-auth-brand small {
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    opacity: 0.8;
+}
+
+.pt-nav {
+    display: flex;
+    gap: 22px;
+}
+
+.pt-nav a {
+    color: #c9d6e8;
+    font-weight: 600;
+    padding: 6px 0;
+    border-bottom: 2px solid transparent;
+}
+
+.pt-nav a:hover {
+    color: #ffffff;
+}
+
+.pt-nav a.active {
+    color: #ffffff;
+    border-bottom-color: #2fd0b0;
+}
+
+.pt-user {
+    margin-left: auto;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    flex-wrap: wrap;
+}
+
+.pt-user-name {
+    font-size: 14px;
+    color: #c9d6e8;
+}
+
+.pt-link {
+    color: #2fd0b0;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.pt-main {
+    flex: 1;
+}
+
+.pt-narrow {
+    max-width: 760px;
+}
+
+.pt-back {
+    display: inline-block;
+    margin-bottom: 14px;
+    color: #173b6c;
+    font-weight: 600;
+}
+
+/* ---------- login ---------- */
+
+.pt-auth-page {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 30px 20px;
+    background: linear-gradient(135deg, #0f2a4d, #173b6c 60%, #16806b);
+}
+
+.pt-auth-card {
+    width: 100%;
+    max-width: 430px;
+    background: #ffffff;
+    border-radius: 16px;
+    padding: 30px;
+    box-shadow: 0 24px 60px rgba(0, 0, 0, 0.3);
+}
+
+.pt-auth-brand {
+    display: flex;
+    align-items: baseline;
+    gap: 10px;
+    font-size: 24px;
+    font-weight: 800;
+    color: #173b6c;
+    margin-bottom: 20px;
+}
+
+.pt-auth-brand small {
+    color: #64748b;
+}
+
+.pt-auth-card h1 {
+    font-size: 24px;
+    color: #173b6c;
+    margin-bottom: 4px;
+}
+
+.pt-auth-help {
+    margin-bottom: 18px;
+}
+
+.pt-tabs {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    background: #eef2f7;
+    border-radius: 10px;
+    padding: 4px;
+    margin-bottom: 22px;
+}
+
+.pt-tab {
+    padding: 10px;
+    border: none;
+    background: transparent;
+    border-radius: 8px;
+    font-weight: 700;
+    color: #526070;
+}
+
+.pt-tab-active {
+    background: #ffffff;
+    color: #173b6c;
+    box-shadow: 0 2px 6px rgba(20, 40, 70, 0.12);
+}
+
+.pt-gap {
+    margin-top: 14px;
+}
+
+.pt-password-row {
+    display: flex;
+    gap: 8px;
+}
+
+.pt-password-row input {
+    flex: 1;
+    min-width: 0;
+}
+
+.pt-submit {
+    width: 100%;
+    margin-top: 20px;
+    padding: 13px;
+    font-size: 16px;
+}
+
+.pt-auth-foot {
+    margin-top: 20px;
+    text-align: center;
+    font-size: 14px;
+    color: #64748b;
+}
+
+.pt-auth-foot a {
+    color: #16a085;
+    font-weight: 600;
+}
+
+.pt-rules {
+    margin-top: 14px;
+}
+
+/* ---------- doctors list ---------- */
+
+.pt-page-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 16px;
+    flex-wrap: wrap;
+}
+
+.pt-list {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.pt-empty {
+    text-align: center;
+    color: #64748b;
+    padding: 44px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 14px;
+}
+
+.pt-doctor {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.pt-doctor-off {
+    opacity: 0.75;
+    background: #f9fafc;
+}
+
+.pt-doctor-head {
+    display: flex;
+    justify-content: space-between;
+    gap: 14px;
+    flex-wrap: wrap;
+}
+
+.pt-doctor h3 {
+    font-size: 19px;
+    color: #173b6c;
+}
+
+.pt-schedule {
+    font-size: 14.5px;
+    color: #334155;
+}
+
+.pt-login-line {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    font-size: 14.5px;
+}
+
+.pt-login-line code,
+.pt-credentials code {
+    background: #eef2f7;
+    padding: 3px 8px;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+.pt-actions {
+    margin-top: 6px;
+}
+
+/* ---------- credentials box ---------- */
+
+.pt-credentials {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 16px;
+    margin: 16px 0;
+    background: #f1f6fc;
+    border: 1px dashed #9db6d6;
+    border-radius: 12px;
+}
+
+.pt-credentials div {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.pt-credentials span {
+    color: #526070;
+    font-size: 14px;
+}
+
+.pt-credentials code {
+    font-size: 16px;
+    font-weight: 700;
+    background: #ffffff;
+    user-select: all;
+}
+
+/* ---------- doctor form ---------- */
+
+.pt-form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.pt-presets {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 14px;
+    font-size: 14px;
+    color: #526070;
+}
+
+.pt-windows {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.pt-window {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.pt-window select {
+    padding: 9px 10px;
+    border: 1px solid #cdd8e5;
+    border-radius: 8px;
+    background: #ffffff;
+}
+
+.pt-modal-text {
+    margin-bottom: 14px;
+}
+
+/* ---------- dialog ---------- */
+
+.pt-modal-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    background: rgba(15, 30, 55, 0.55);
+}
+
+.pt-modal {
+    width: 100%;
+    max-width: 480px;
+    max-height: 90vh;
+    overflow-y: auto;
+    background: #ffffff;
+    border-radius: 14px;
+    padding: 24px;
+    box-shadow: 0 20px 50px rgba(10, 30, 60, 0.3);
+}
+
+.pt-modal h2 {
+    font-size: 19px;
+    color: #173b6c;
+    margin-bottom: 10px;
+}
+
+@media (max-width: 720px) {
+
+    .pt-header-inner {
+        gap: 14px;
+    }
+
+    .pt-user {
+        margin-left: 0;
+        width: 100%;
+    }
+}

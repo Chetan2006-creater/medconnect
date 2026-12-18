@@ -1,0 +1,234 @@
+.em-page {
+    background: #f5f8fc;
+    color: #172033;
+}
+
+.em-topbar {
+    background: #ffffff;
+    padding: 18px 7%;
+    border-bottom: 1px solid #e5eaf1;
+}
+
+.em-back {
+    color: #173b6c;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.em-content {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 28px 5% 60px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* Banner */
+
+.em-banner {
+    background: #b3261e;
+    color: #ffffff;
+    border-radius: 14px;
+    padding: 26px;
+}
+
+.em-banner h1 {
+    margin: 0 0 8px;
+    font-size: 28px;
+}
+
+.em-banner p {
+    margin: 0 0 18px;
+    opacity: 0.95;
+}
+
+.em-numbers {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+}
+
+.em-number {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    padding: 14px;
+    background: #ffffff;
+    color: #7a1712;
+    border-radius: 10px;
+    text-decoration: none;
+}
+
+.em-number strong {
+    font-size: 30px;
+    line-height: 1.1;
+}
+
+.em-number span {
+    font-weight: 600;
+    color: #172033;
+}
+
+.em-number small {
+    color: #64748b;
+}
+
+/* Cards */
+
+.em-card {
+    background: #ffffff;
+    border: 1px solid #e1e8f0;
+    border-radius: 12px;
+    padding: 23px;
+    box-shadow: 0 3px 12px rgba(20, 50, 90, 0.05);
+}
+
+.em-card h2 {
+    margin: 0 0 12px;
+    font-size: 20px;
+    color: #173c63;
+}
+
+.em-card-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-bottom: 4px;
+}
+
+.em-card-head h2 {
+    margin: 0;
+}
+
+.em-list {
+    margin: 0;
+    padding-left: 20px;
+    line-height: 1.8;
+}
+
+.em-muted {
+    color: #64748b;
+    font-size: 14px;
+    margin: 4px 0;
+}
+
+.em-message {
+    margin: 10px 0 0;
+    padding: 10px 12px;
+    background: #fff6e0;
+    color: #8a5a00;
+    border-radius: 8px;
+    font-size: 14px;
+}
+
+.em-error {
+    padding: 10px 12px;
+    background: #fdecea;
+    color: #b3261e;
+    border-radius: 8px;
+}
+
+.em-footnote {
+    margin: 16px 0 0;
+    font-size: 13px;
+    color: #64748b;
+}
+
+/* Hospitals */
+
+.em-hospitals {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 14px;
+}
+
+.em-hospital {
+    display: flex;
+    justify-content: space-between;
+    gap: 16px;
+    flex-wrap: wrap;
+    padding: 16px;
+    border: 1px solid #e1e8f0;
+    border-radius: 10px;
+}
+
+.em-hospital-main {
+    flex: 1 1 280px;
+}
+
+.em-hospital h3 {
+    margin: 0 0 4px;
+    font-size: 18px;
+    color: #173c63;
+}
+
+.em-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin: 8px 0 0;
+}
+
+.em-tags span {
+    background: #edf5ff;
+    color: #245b91;
+    padding: 5px 10px;
+    border-radius: 6px;
+    font-size: 12.5px;
+}
+
+.em-tags .em-distance {
+    background: #fdecea;
+    color: #b3261e;
+    font-weight: 600;
+}
+
+.em-hospital-actions {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.em-btn {
+    display: inline-block;
+    padding: 9px 15px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+    border: 1px solid transparent;
+    cursor: pointer;
+    font-family: inherit;
+}
+
+.em-btn-danger {
+    background: #b3261e;
+    color: #ffffff;
+}
+
+.em-btn-primary {
+    background: #173b6c;
+    color: #ffffff;
+}
+
+.em-btn-outline {
+    background: #ffffff;
+    color: #173b6c;
+    border-color: #173b6c;
+}
+
+.em-btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+@media (max-width: 640px) {
+    .em-numbers {
+        grid-template-columns: 1fr;
+    }
+}

@@ -1,0 +1,56 @@
+.app-shell {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.app-main {
+    flex: 1;
+}
+
+.footer-links {
+    margin-top: 16px;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 22px;
+}
+
+.footer-links a {
+    color: #b8c4d3;
+    font-size: 14px;
+}
+
+.footer-links a:hover {
+    color: #ffffff;
+    text-decoration: underline;
+}
+
+/* Not found page */
+
+.nf-page {
+    max-width: 560px;
+    margin: 0 auto;
+    padding: 90px 25px;
+    text-align: center;
+}
+
+.nf-page h1 {
+    font-size: 64px;
+    color: #173b6c;
+    margin-bottom: 6px;
+}
+
+.nf-page p {
+    color: #64748b;
+    margin-bottom: 24px;
+}
+
+.nf-page a {
+    display: inline-block;
+    padding: 12px 22px;
+    background: #173b6c;
+    color: #ffffff;
+    border-radius: 8px;
+    font-weight: 600;
+}

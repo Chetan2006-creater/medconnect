@@ -1,0 +1,19 @@
+# Dependencies
+node_modules/
+
+# Secrets: never commit these
+.env
+.env.*
+!.env.example
+
+# Build output
+dist/
+build/
+
+# Logs and OS files
+*.log
+.DS_Store
+
+# Generated hospital logins (contain passwords)
+backend/scripts/output/
+backend/scripts/hospital_accounts.csv

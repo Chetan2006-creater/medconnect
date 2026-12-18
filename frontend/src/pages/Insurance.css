@@ -1,0 +1,252 @@
+/* Health insurance guide */
+
+.in-page {
+    background: #f7f9fc;
+}
+
+.in-container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 25px;
+}
+
+.in-hero {
+    background: linear-gradient(135deg, #0f2a4d, #173b6c 55%, #16806b);
+    color: #ffffff;
+    padding: 64px 0 56px;
+}
+
+.in-badge {
+    display: inline-block;
+    padding: 7px 14px;
+    background: rgba(255, 255, 255, 0.14);
+    border-radius: 999px;
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 18px;
+}
+
+.in-hero h1 {
+    font-size: 40px;
+    line-height: 1.2;
+    max-width: 700px;
+    margin-bottom: 14px;
+}
+
+.in-hero p {
+    max-width: 640px;
+    font-size: 17px;
+    line-height: 1.6;
+    opacity: 0.92;
+}
+
+.in-hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 28px;
+}
+
+.in-btn {
+    display: inline-block;
+    padding: 13px 22px;
+    border-radius: 10px;
+    font-weight: 700;
+    font-size: 15px;
+    text-align: center;
+    white-space: nowrap;
+}
+
+.in-btn-primary {
+    background: #16a085;
+    color: #ffffff;
+}
+
+.in-btn-primary:hover {
+    background: #12856e;
+}
+
+.in-btn-light {
+    background: #ffffff;
+    color: #173b6c;
+}
+
+.in-btn-light:hover {
+    background: #eef3fa;
+}
+
+.in-body {
+    padding-top: 30px;
+    padding-bottom: 70px;
+}
+
+.in-notice {
+    padding: 14px 18px;
+    background: #fff6e0;
+    border: 1px solid #f0dca6;
+    color: #7a5200;
+    border-radius: 12px;
+    font-size: 14.5px;
+    line-height: 1.5;
+}
+
+.in-section {
+    margin-top: 44px;
+}
+
+.in-section h2 {
+    font-size: 26px;
+    color: #173b6c;
+    margin-bottom: 18px;
+}
+
+.in-grid {
+    display: grid;
+    gap: 18px;
+}
+
+.in-grid-3 {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.in-grid-2 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.in-card {
+    background: #ffffff;
+    border: 1px solid #e1e8f0;
+    border-radius: 14px;
+    padding: 22px;
+    box-shadow: 0 3px 12px rgba(20, 50, 90, 0.05);
+}
+
+.in-card h3 {
+    font-size: 18px;
+    color: #173b6c;
+    margin-bottom: 8px;
+}
+
+.in-card p {
+    color: #475569;
+    line-height: 1.6;
+    font-size: 15px;
+}
+
+.in-card ul {
+    padding-left: 20px;
+    line-height: 1.9;
+    color: #334155;
+}
+
+.in-card-accent {
+    border-color: #9dd9cb;
+    background: #f1fbf8;
+}
+
+.in-icon {
+    font-size: 30px;
+    margin-bottom: 8px;
+}
+
+.in-muted {
+    margin-top: 10px;
+    font-size: 13.5px;
+    color: #64748b;
+}
+
+.in-scheme {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 24px;
+    flex-wrap: wrap;
+}
+
+.in-scheme > div {
+    flex: 1 1 420px;
+}
+
+.in-checks {
+    list-style: none;
+    padding: 0;
+}
+
+.in-checks li {
+    position: relative;
+    padding-left: 30px;
+}
+
+.in-checks li::before {
+    content: "✓";
+    position: absolute;
+    left: 0;
+    color: #16a085;
+    font-weight: 800;
+}
+
+.in-faq {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.in-faq details {
+    background: #ffffff;
+    border: 1px solid #e1e8f0;
+    border-radius: 12px;
+    padding: 16px 20px;
+}
+
+.in-faq summary {
+    cursor: pointer;
+    font-weight: 700;
+    color: #173b6c;
+}
+
+.in-faq p {
+    margin-top: 10px;
+    color: #475569;
+    line-height: 1.6;
+}
+
+.in-cta {
+    margin-top: 50px;
+    padding: 32px;
+    border-radius: 16px;
+    background: linear-gradient(135deg, #173b6c, #16806b);
+    color: #ffffff;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.in-cta h2 {
+    color: #ffffff;
+    margin-bottom: 6px;
+}
+
+.in-cta p {
+    opacity: 0.92;
+}
+
+@media (max-width: 860px) {
+
+    .in-grid-3 {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media (max-width: 600px) {
+
+    .in-hero h1 {
+        font-size: 30px;
+    }
+
+    .in-grid-3,
+    .in-grid-2 {
+        grid-template-columns: 1fr;
+    }
+}

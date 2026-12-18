@@ -1,0 +1,5 @@
+{
+  "name": "mediconnect",
+  "private": true,
+  "description": "MediConnect: find hospitals, book doctors and manage care. The app lives in frontend/ and backend/."
+}

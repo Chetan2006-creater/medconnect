@@ -1,0 +1,106 @@
+/* Shared navbar additions (base styles live in index.css) */
+
+.nb-menu {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex: 1;
+    gap: 30px;
+    margin-left: 40px;
+}
+
+.nb-links {
+    display: flex;
+    gap: 28px;
+}
+
+.nb-links a {
+    color: #526070;
+    font-weight: 500;
+    padding: 6px 0;
+    border-bottom: 2px solid transparent;
+}
+
+.nb-links a:hover {
+    color: #16a085;
+}
+
+.nb-links a.active {
+    color: #173b6c;
+    font-weight: 700;
+    border-bottom-color: #16a085;
+}
+
+.nb-links a.nb-emergency {
+    color: #b3261e;
+}
+
+.nb-links a.nb-emergency.active {
+    border-bottom-color: #b3261e;
+}
+
+.nb-actions {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.nb-toggle {
+    display: none;
+    background: none;
+    border: 1px solid #d5dde8;
+    border-radius: 8px;
+    padding: 6px 12px;
+    font-size: 20px;
+    line-height: 1.2;
+    color: #173b6c;
+}
+
+@media (max-width: 800px) {
+
+    .nb-toggle {
+        display: block;
+    }
+
+    .nb-menu {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        margin: 0;
+        padding: 14px 25px 22px;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 18px;
+        background: #ffffff;
+        border-bottom: 1px solid #e5eaf0;
+        box-shadow: 0 12px 20px rgba(20, 40, 70, 0.08);
+    }
+
+    .nb-menu-open {
+        display: flex;
+    }
+
+    .nb-links {
+        flex-direction: column;
+        gap: 4px;
+    }
+
+    .nb-links a {
+        padding: 10px 0;
+        border-bottom: none;
+        border-left: 3px solid transparent;
+        padding-left: 10px;
+    }
+
+    .nb-links a.active,
+    .nb-links a.nb-emergency.active {
+        border-left-color: #16a085;
+        border-bottom: none;
+    }
+
+    .nb-actions {
+        justify-content: flex-start;
+    }
+}

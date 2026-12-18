@@ -1,0 +1,202 @@
+/* Shared building blocks for the records and staff pages */
+
+.ui-container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 32px 25px 70px;
+}
+
+.ui-title {
+    font-size: 28px;
+    color: #173b6c;
+    margin-bottom: 4px;
+}
+
+.ui-subtitle {
+    color: #64748b;
+    margin-bottom: 24px;
+}
+
+.ui-card {
+    background: #ffffff;
+    border: 1px solid #e1e8f0;
+    border-radius: 14px;
+    padding: 22px;
+    box-shadow: 0 3px 12px rgba(20, 50, 90, 0.05);
+}
+
+.ui-card h2 {
+    font-size: 19px;
+    color: #173b6c;
+    margin-bottom: 14px;
+}
+
+.ui-muted {
+    color: #64748b;
+    font-size: 14px;
+}
+
+.ui-status {
+    text-align: center;
+    color: #64748b;
+    padding: 60px 20px;
+}
+
+/* Buttons */
+
+.ui-btn {
+    display: inline-block;
+    padding: 10px 16px;
+    border-radius: 9px;
+    border: 1px solid transparent;
+    font-size: 14px;
+    font-weight: 600;
+    text-align: center;
+    cursor: pointer;
+    white-space: nowrap;
+}
+
+.ui-btn-primary { background: #173b6c; color: #ffffff; }
+.ui-btn-primary:hover:not(:disabled) { background: #0f2a4d; }
+
+.ui-btn-outline { background: #ffffff; color: #173b6c; border-color: #173b6c; }
+.ui-btn-outline:hover:not(:disabled) { background: #eef3fa; }
+
+.ui-btn-success { background: #1b7a3d; color: #ffffff; }
+.ui-btn-success:hover:not(:disabled) { background: #155f2f; }
+
+.ui-btn-danger { background: #ffffff; color: #b3261e; border-color: #b3261e; }
+.ui-btn-danger:hover:not(:disabled) { background: #fdecea; }
+
+.ui-btn-light { background: #eef2f7; color: #334155; }
+.ui-btn-light:hover:not(:disabled) { background: #e2e8f0; }
+
+.ui-btn:disabled { opacity: 0.55; cursor: not-allowed; }
+
+.ui-link-btn {
+    background: none;
+    border: none;
+    padding: 0;
+    color: #16a085;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+.ui-link-btn:hover { text-decoration: underline; }
+
+/* Tabs */
+
+.ui-tabs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 20px;
+}
+
+.ui-tab {
+    padding: 9px 16px;
+    background: #ffffff;
+    color: #245b91;
+    border: 1px solid #cfe2f7;
+    border-radius: 9px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.ui-tab-active {
+    background: #173b6c;
+    color: #ffffff;
+    border-color: #173b6c;
+}
+
+/* Alerts */
+
+.ui-alert {
+    padding: 11px 14px;
+    border-radius: 10px;
+    font-size: 14px;
+    margin-bottom: 16px;
+}
+
+.ui-alert-error   { background: #fdecea; color: #b3261e; }
+.ui-alert-success { background: #e6f6ec; color: #1b7a3d; }
+.ui-alert-info    { background: #edf5ff; color: #245b91; }
+
+/* Badges */
+
+.ui-badge {
+    display: inline-block;
+    padding: 4px 10px;
+    border-radius: 6px;
+    font-size: 12.5px;
+    font-weight: 600;
+    background: #edf5ff;
+    color: #245b91;
+}
+
+.ui-badge-pending   { background: #fff6e0; color: #8a5a00; }
+.ui-badge-confirmed,
+.ui-badge-completed,
+.ui-badge-shared    { background: #e6f6ec; color: #1b7a3d; }
+.ui-badge-cancelled,
+.ui-badge-no_show   { background: #fdecea; color: #b3261e; }
+.ui-badge-private   { background: #eef2f7; color: #475569; }
+
+/* Forms */
+
+.ui-form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px 18px;
+}
+
+.ui-field { display: flex; flex-direction: column; gap: 6px; }
+.ui-field-wide { grid-column: 1 / -1; }
+
+.ui-field label {
+    font-size: 14px;
+    font-weight: 600;
+    color: #173b6c;
+}
+
+.ui-field input,
+.ui-field select,
+.ui-field textarea {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 10px 12px;
+    border: 1px solid #cdd8e5;
+    border-radius: 9px;
+    font-size: 15px;
+    font-family: inherit;
+    background: #ffffff;
+}
+
+.ui-field input:focus,
+.ui-field select:focus,
+.ui-field textarea:focus {
+    outline: none;
+    border-color: #173b6c;
+}
+
+.ui-checkbox {
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+    font-size: 14px;
+    color: #334155;
+}
+
+.ui-checkbox input { margin-top: 3px; }
+
+.ui-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 18px;
+}
+
+@media (max-width: 640px) {
+    .ui-form-grid { grid-template-columns: 1fr; }
+    .ui-title { font-size: 24px; }
+}
